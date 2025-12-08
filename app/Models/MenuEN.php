@@ -15,7 +15,7 @@ class MenuEN extends Model
         'parent_id',
         'order',
         'active',
-        'post_id'
+        'post_uuid'
     ];
 
     public function children()
@@ -30,6 +30,6 @@ class MenuEN extends Model
 
     public function post()
     {
-        return $this->belongsTo(PostEN::class, 'post_id');
+        return $this->belongsTo(PostEN::class, 'post_uuid', 'uuid');
     }
 }

@@ -1,15 +1,16 @@
 <?php
 
-use App\Http\Controllers\Api\EN\CategoryControllerEN;
-use App\Http\Controllers\Api\EN\MenuControllerEN;
-use App\Http\Controllers\Api\EN\PostControllerEN;
+use Illuminate\Http\Request;
+
+use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\AuthController;
-use App\Http\Controllers\Api\CategoryController;
-use App\Http\Controllers\Api\DashboardController;
 use App\Http\Controllers\Api\MenuController;
 use App\Http\Controllers\Api\PostController;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Api\CategoryController;
+use App\Http\Controllers\Api\DashboardController;
+use App\Http\Controllers\Api\EN\MenuControllerEN;
+use App\Http\Controllers\Api\EN\PostControllerEN;
+use App\Http\Controllers\Api\EN\CategoryControllerEN;
 
 // Dashboard
 Route::prefix('v1')->group(function () {

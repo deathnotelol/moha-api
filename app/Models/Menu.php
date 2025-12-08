@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Menu extends Model
 {
-    protected $fillable = ['title', 'url', 'parent_id', 'order', 'active', 'post_id'];
+    protected $fillable = ['title', 'url', 'parent_id', 'order', 'active', 'post_uuid'];
 
     public function children()
     {
